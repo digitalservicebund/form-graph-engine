@@ -31,7 +31,7 @@
   ],
   "author": "chohner",
   "license": "MIT",
-  "packageManager": "pnpm@11.22.0",
+  "packageManager": "pnpm@12.23.0",
   "devEngines": {
     "runtime": {
       "name": "node",
@@ -41,7 +41,7 @@
   },
   "engines": {
     "node": ">=22",
-    "pnpm": "^11"
+    "pnpm": "^12"
   },
   "peerDependencies": {
     "zod": ">=4.3.0 <5"

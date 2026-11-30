@@ -220,7 +220,7 @@ Docs live in [`docs/`](docs): [concepts](docs/concepts.md), [decision records](d
 - Development Node: 26 (for direct TypeScript execution in local workflows)
 - Runtime support for consumers: Node 22+
 - Build target: ES2020 output in dist
-- pnpm >= 11
+- pnpm >= 12
 
 ## Contributing
 
