@@ -47,7 +47,7 @@
     "zod": ">=4.3.0 <5"
   },
   "devDependencies": {
-    "@types/node": "^26.6.8",
+    "@types/node": "^26.6.11",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "typescript": "^6.0.3",

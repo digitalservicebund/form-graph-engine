@@ -234,8 +234,8 @@ importers:
   .:
     devDependencies:
       '@types/node':
-        specifier: ^26.6.8
-        version: 26.6.8
+        specifier: ^26.6.11
+        version: 26.6.11
       node:
         specifier: runtime:^26.7.0
         version: runtime:26.13.1
@@ -501,8 +501,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@types/node@26.6.8':
-    resolution: {integrity: sha512-Xo5PW7XYoTRn8nhGBo73qpqBMFvkCIX0g0m6jtWpPo7C7oeEaMdjBJtNBNZDISRpx9/LvvIqvf9tUB3I+mDTSQ==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   node@runtime:26.13.1:
     resolution:
@@ -799,7 +799,7 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.95.0':
     optional: true
 
-  '@types/node@26.6.8':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
